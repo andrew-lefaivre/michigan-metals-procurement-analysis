@@ -1,0 +1,11 @@
+product_id,description,product_family,family_name,gauge_in,finished_size,master_coil_width_in,processing,expected_yield
+MM-101,HR P&O .120 x 12.5 slit coil,HRPO,Hot Rolled Pickled & Oiled,0.12,12.5 in slit coil,60,Slit,0.98
+MM-102,HR .187 x 48 x 120 cut-to-length sheet,HR,Hot Rolled,0.187,48 x 120 in sheet,48,CTL,0.975
+MM-103,HSLA Gr50 .090 x 9.75 slit coil,HSLA,High-Strength Low-Alloy (Grade 50),0.09,9.75 in slit coil,60,Slit,0.98
+MM-104,CR .036 x 36 x 96 cut-to-length sheet,CR,Cold Rolled,0.036,36 x 96 in sheet,36,CTL,0.975
+MM-105,CR .060 x 15.5 slit coil,CR,Cold Rolled,0.06,15.5 in slit coil,48,Slit,0.98
+MM-106,HDG G90 .040 x 11 slit coil,HDG,Hot-Dip Galvanized,0.04,11 in slit coil,44,Slit,0.98
+MM-107,Galvanneal A40 .030 x 30 x 72 CTL sheet,GA,Galvanneal,0.03,30 x 72 in sheet,60,CTL,0.975
+MM-108,HDG G60 .060 x 48 x 96 CTL sheet,HDG,Hot-Dip Galvanized,0.06,48 x 96 in sheet,48,CTL,0.975
+MM-109,Galvalume AZ55 .024 x 20 slit coil,GL,Galvalume,0.024,20 in slit coil,40,Slit,0.985
+MM-110,Pre-painted galv .024 x 20 slit coil,PPGI,Pre-Painted Galvanized,0.024,20 in slit coil,40,Slit,0.985

@@ -1,0 +1,8 @@
+supplier_id,supplier_name,supplier_type,location,quoted_lead_time_weeks,payment_terms,inbound_freight_per_ton,products_supplied,processes,toll_rate_slit_per_ton,toll_rate_ctl_per_ton,quoted_turnaround_days
+S01,Magnolia Steel Works,Steel mill,"Decatur, AL",6,Net 30,58,HR; HRPO; HSLA; CR,,,,
+S02,Wabash Flat Rolled,Steel mill,"Portage, IN",5,Net 30,24,HR; HRPO; HSLA; CR; HDG; GA,,,,
+S03,Cuyahoga Sheet Co.,Steel mill,"Cleveland, OH",5,"1% 10, Net 30",31,CR; HDG; GA,,,,
+S04,Prairie Coil Coaters,Steel mill,"Joliet, IL",8,Net 45,36,GL; PPGI,,,,
+OP1,Kent Precision Slitting,Outside processor (toller),"Wyoming, MI",,Net 30,,,Slit; CTL,38,45,7
+OP2,Lakeshore CTL Services,Outside processor (toller),"Holland, MI",,Net 30,,,CTL,,42,5
+OP3,Thornapple Processing,Outside processor (toller),"Hastings, MI",,Net 30,,,Slit,32,,6

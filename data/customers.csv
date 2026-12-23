@@ -1,0 +1,9 @@
+customer_id,customer_name,industry,location
+C01,Lakeview Stamping,Automotive,"Holland, MI"
+C02,Grand River Appliance,Appliance,"Benton Harbor, MI"
+C03,Westshore Office Furniture,Office Furniture,"Zeeland, MI"
+C04,Heartland Ag Equipment,Agricultural Equipment,"Fort Wayne, IN"
+C05,Northpoint Building Products,Building Products,"Elkhart, IN"
+C06,Thermal Air HVAC,HVAC,"Grand Rapids, MI"
+C07,Kent County Fabrication,General Fabrication,"Kentwood, MI"
+C08,Summit Mobility Systems,Automotive (EV),"Lansing, MI"
