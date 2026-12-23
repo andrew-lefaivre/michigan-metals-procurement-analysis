@@ -4,8 +4,6 @@ A procurement analytics dashboard for a simulated flat-rolled steel service cent
 
 > **Note:** Michigan Metals LLC is a fictional company, and all customer, supplier and order data is simulated. Purchase prices move with the real U.S. Producer Price Index for steel mill products ([FRED: WPU1017](https://fred.stlouisfed.org/series/WPU1017)). See [Data](#data) for details.
 
-![Total Impact page](images/07_total_impact.jpg)
-
 ---
 
 ## Headline results
