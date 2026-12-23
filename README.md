@@ -142,7 +142,7 @@ The four quantified impacts and their total.
 
 ---
 
-## What I'd do next
+## Next Steps for further analysis
 
 - **Part 2 in R:** statistical demand forecasts by product, then safety stock and reorder points using actual lead-time variability, loaded back into Power BI as a reorder plan.
 - **A carrying-cost model** to put a dollar figure on the inventory buffer that an unreliable supplier requires.
