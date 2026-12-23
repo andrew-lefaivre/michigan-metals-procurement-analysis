@@ -169,4 +169,4 @@ The four quantified impacts and their total.
 
 ---
 
-**Andrew LeFaivre** · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · andrew.lefaivre14@gmail.com
+**Andrew LeFaivre** · [LinkedIn](https://www.linkedin.com/in/andrew-lefaivre) · andrew.lefaivre14@gmail.com
